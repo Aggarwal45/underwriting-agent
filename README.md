@@ -2,7 +2,7 @@
 
 Turns a small business's bank statement CSV into lending metrics, an
 **APPROVE / REVIEW / DECLINE** decision and a credit memo, in seconds instead of hours.
-*Live demo:https://underwriting-agent-1.streamlit.app/
+*Live demo: https://underwriting-agent-1.streamlit.app/
 
 
 
